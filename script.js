@@ -2,6 +2,7 @@ if (/fullcpgrid/.test(window.location.href)) {
   document.body.style.setProperty('--animation-duration', '1s');
   document.body.style.setProperty('--animation-delay', '8ms');
 }
+
 const digits = [
   '111101101101111',
   '110010010010111',
